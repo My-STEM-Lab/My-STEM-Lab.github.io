@@ -165,9 +165,12 @@
 
       <div class="col price-col">
         <h3>Pricing</h3>
-        <div class="price-row"><p class="lvl">GCSE</p><p class="amt">£25 <span>/ hr</span></p></div>
-        <div class="price-row"><p class="lvl">A-Level</p><p class="amt">£40 <span>/ hr</span></p></div>
-        <div class="price-row"><p class="lvl">STEP · ESAT · TMUA</p><p class="amt">£60 <span>/ hr</span></p></div>
+        <!-- data-tier joins to `match:` in _config.yml. render.js overwrites each
+             amount from there, so these values are only a preview if you open this
+             file directly — the rendered PNG always follows _config.yml. -->
+        <div class="price-row" data-tier="GCSE"><p class="lvl">GCSE</p><p class="amt">£25 <span>/ hr</span></p></div>
+        <div class="price-row" data-tier="A-Level"><p class="lvl">A-Level</p><p class="amt">£40 <span>/ hr</span></p></div>
+        <div class="price-row" data-tier="Admissions test"><p class="lvl">STEP · ESAT · TMUA</p><p class="amt">£60 <span>/ hr</span></p></div>
       </div>
     </div>
 
