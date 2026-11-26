@@ -3,10 +3,9 @@ title: FSMQ Additional Maths
 slug: gcse-fsmq
 level: GCSE
 order: 4
-price: "£25"
 boards: "OCR"
 subtitle: "The best possible bridge between GCSE and A-Level — and a genuine advantage when you get there."
-description: "OCR FSMQ Additional Maths tuition online, 1-to-1. Calculus, trigonometry and more for strong GCSE mathematicians. £25 per hour."
+description: "OCR FSMQ Additional Maths tuition online, 1-to-1. Calculus, trigonometry and more for strong GCSE mathematicians."
 blurb: "OCR's Level 3 qualification for strong GCSE mathematicians. A real head start on A-Level."
 ---
 

@@ -3,10 +3,9 @@ title: STEP
 slug: step
 level: Admissions test
 order: 2
-price: "£60"
 boards: "Sixth Term Examination Paper"
 subtitle: "Three hours, twelve questions, your best six count. The hardest maths exam you'll sit at school — and the most rewarding."
-description: "STEP Maths preparation online, 1-to-1. STEP 2 and STEP 3, for Cambridge and Warwick offers. £60 per hour."
+description: "STEP Maths preparation online, 1-to-1. STEP 2 and STEP 3, for Cambridge and Warwick offers."
 blurb: "STEP 2 and 3. Long-form problem solving for Cambridge and Warwick offers."
 ---
 

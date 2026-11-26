@@ -3,10 +3,9 @@ title: GCSE Computer Science
 slug: gcse-computer-science
 level: GCSE
 order: 3
-price: "£25"
 boards: "AQA · OCR"
 subtitle: "Programming you can actually write from scratch, plus the theory paper that trips up strong coders."
-description: "GCSE Computer Science tuition online, 1-to-1. Python programming and theory, AQA and OCR. £25 per hour with a free trial."
+description: "GCSE Computer Science tuition online, 1-to-1. Python programming and theory, AQA and OCR."
 blurb: "Python, algorithms, and the theory paper. For coders and complete beginners alike."
 ---
 

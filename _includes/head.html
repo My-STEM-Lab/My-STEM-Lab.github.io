@@ -1,16 +1,16 @@
 <head>
-  <meta charset="utf-8">
+  {% capture price_note %}{%- if page.level -%}{%- assign t = site.pricing | where: "match", page.level | first -%}{%- if t %} {{ t.price }} {{ t.unit }} with a free {{ site.trial_adj }} trial.{% endif -%}{%- endif -%}{% endcapture %}  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f2742">
 
   <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | truncate: 200 }}">
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | append: price_note | truncate: 200 }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
   <!-- Link preview for WhatsApp, iMessage and social shares -->
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}">
-  <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | truncate: 200 }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | append: price_note | truncate: 200 }}">
   <meta property="og:image" content="{{ '/MyStemLab_Poster.png' | absolute_url }}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ page.url | absolute_url }}">

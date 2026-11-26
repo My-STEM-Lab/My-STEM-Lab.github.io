@@ -3,10 +3,9 @@ title: ESAT
 slug: esat
 level: Admissions test
 order: 3
-price: "£60"
 boards: "Engineering and Science Admissions Test"
 subtitle: "27 questions in 40 minutes, per module, with no calculator. Fluency beats depth."
-description: "ESAT preparation online, 1-to-1. Mathematics 1, Mathematics 2 and Physics modules for Cambridge and Imperial applicants. £60 per hour."
+description: "ESAT preparation online, 1-to-1. Mathematics 1, Mathematics 2 and Physics modules for Cambridge and Imperial applicants."
 blurb: "Maths 1, Maths 2 and Physics modules. Built around speed and elimination."
 ---
 

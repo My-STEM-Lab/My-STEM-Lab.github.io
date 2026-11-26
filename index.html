@@ -50,48 +50,51 @@ description: "Online 1-to-1 tuition in Maths, Further Maths, Physics and Computi
       <p class="section-lede">Paid per session — no packages, no joining fee, and the first {{ site.trial_length }} are free. Every subject page sets out what's covered and the free resources that go with it.</p>
     </div>
 
+    {%- assign tier_gcse = site.pricing | where: "match", "GCSE" | first -%}
     <div class="level-head mt"><h3>GCSE</h3>
-      <p class="level-price"><b>£25</b><span>per hour</span></p></div>
+      <p class="level-price"><b>{{ tier_gcse.price }}</b><span>{{ tier_gcse.unit }}</span></p></div>
     <div class="grid grid-4" style="margin-bottom:2.5rem">
       {% assign gcse = site.subjects | where: "level", "GCSE" | sort: "order" %}
-      {% for s in gcse %}
+      {% for s in gcse %}{% assign tp = tier_gcse.price %}
         <a class="subject-card" href="{{ s.url | relative_url }}">
           <h3>{{ s.title }}</h3>
           <p>{{ s.blurb }}</p>
           <span class="card-foot">
-            <span class="card-price">{{ s.price }}<small>/hr</small></span>
+            <span class="card-price">{{ tp }}<small>/hr</small></span>
             <span class="more">Read more →</span>
           </span>
         </a>
       {% endfor %}
     </div>
 
+    {%- assign tier_alevel = site.pricing | where: "match", "A-Level" | first -%}
     <div class="level-head"><h3>A-Level</h3>
-      <p class="level-price"><b>£40</b><span>per hour</span></p></div>
+      <p class="level-price"><b>{{ tier_alevel.price }}</b><span>{{ tier_alevel.unit }}</span></p></div>
     <div class="grid grid-3" style="margin-bottom:2.5rem">
       {% assign alevel = site.subjects | where: "level", "A-Level" | sort: "order" %}
-      {% for s in alevel %}
+      {% for s in alevel %}{% assign tp = tier_alevel.price %}
         <a class="subject-card" href="{{ s.url | relative_url }}">
           <h3>{{ s.title }}</h3>
           <p>{{ s.blurb }}</p>
           <span class="card-foot">
-            <span class="card-price">{{ s.price }}<small>/hr</small></span>
+            <span class="card-price">{{ tp }}<small>/hr</small></span>
             <span class="more">Read more →</span>
           </span>
         </a>
       {% endfor %}
     </div>
 
+    {%- assign tier_tests = site.pricing | where: "match", "Admissions test" | first -%}
     <div class="level-head"><h3>University admissions tests</h3>
-      <p class="level-price"><b>£60</b><span>per hour</span></p></div>
+      <p class="level-price"><b>{{ tier_tests.price }}</b><span>{{ tier_tests.unit }}</span></p></div>
     <div class="grid grid-3">
       {% assign tests = site.subjects | where: "level", "Admissions test" | sort: "order" %}
-      {% for s in tests %}
+      {% for s in tests %}{% assign tp = tier_tests.price %}
         <a class="subject-card" href="{{ s.url | relative_url }}">
           <h3>{{ s.title }}</h3>
           <p>{{ s.blurb }}</p>
           <span class="card-foot">
-            <span class="card-price">{{ s.price }}<small>/hr</small></span>
+            <span class="card-price">{{ tp }}<small>/hr</small></span>
             <span class="more">Read more →</span>
           </span>
         </a>

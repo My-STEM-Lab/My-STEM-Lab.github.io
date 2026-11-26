@@ -3,10 +3,9 @@ title: TMUA
 slug: tmua
 level: Admissions test
 order: 1
-price: "£60"
 boards: "Test of Mathematics for University Admission"
 subtitle: "Two papers, 20 questions each, no calculator — and a very different skill from A-Level."
-description: "TMUA preparation online, 1-to-1. Paper 1 applications and Paper 2 mathematical reasoning, taught by a top 10% scorer. £60 per hour."
+description: "TMUA preparation online, 1-to-1. Paper 1 applications and Paper 2 mathematical reasoning, taught by a top 10% scorer."
 blurb: "Top 10% nationally myself. Paper 1 speed and Paper 2 logic, taught separately."
 ---
 

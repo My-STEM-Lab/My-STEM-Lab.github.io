@@ -41,14 +41,17 @@ trial_adj: "30-minute"          # adjective form, e.g. "a 30-minute trial"
 # --- Pricing (shown on the home page and the pricing table) ------------------
 pricing:
   - level: GCSE
+    match: GCSE                 # joins to the `level:` in _subjects/*.md
     price: "£25"
     unit: "per hour"
     detail: "Maths, Physics, Computer Science, FSMQ"
   - level: A-Level
+    match: A-Level
     price: "£40"
     unit: "per hour"
     detail: "Maths, Further Maths, Physics"
   - level: STEP / ESAT / TMUA
+    match: Admissions test
     price: "£60"
     unit: "per hour"
     detail: "University admissions test preparation"

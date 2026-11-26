@@ -3,10 +3,9 @@ title: A-Level Maths
 slug: a-level-maths
 level: A-Level
 order: 1
-price: "£40"
 boards: "Edexcel · AQA · OCR · OCR MEI"
 subtitle: "Pure, Statistics and Mechanics — taught by someone who sat these papers this summer."
-description: "A-Level Maths tuition online, 1-to-1. Pure, Statistics and Mechanics across all boards. £40 per hour with a free trial session."
+description: "A-Level Maths tuition online, 1-to-1. Pure, Statistics and Mechanics across all boards."
 blurb: "Pure, Stats and Mechanics across all boards. A* in this exact course, this summer."
 ---
 
