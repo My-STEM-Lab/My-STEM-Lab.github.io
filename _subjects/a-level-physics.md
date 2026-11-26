@@ -3,10 +3,10 @@ title: A-Level Physics
 slug: a-level-physics
 level: A-Level
 order: 3
-price: "£30"
+price: "£40"
 boards: "AQA · OCR A · OCR B · Edexcel"
 subtitle: "From mechanics to quantum — plus the mathematical fluency that makes physics feel easier."
-description: "A-Level Physics tuition online, 1-to-1. All boards, all modules, including practical endorsement support. £30 per hour."
+description: "A-Level Physics tuition online, 1-to-1. All boards, all modules, including practical endorsement support. £40 per hour."
 blurb: "All modules, all boards. Strong on the maths that makes physics click."
 ---
 

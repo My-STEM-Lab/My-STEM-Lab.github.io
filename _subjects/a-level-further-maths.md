@@ -3,10 +3,10 @@ title: A-Level Further Maths
 slug: a-level-further-maths
 level: A-Level
 order: 2
-price: "£30"
+price: "£40"
 boards: "Edexcel · AQA · OCR · OCR MEI"
 subtitle: "The subject I scored 92% in. Core Pure plus whichever optional modules your school teaches."
-description: "A-Level Further Maths tuition online, 1-to-1. Core Pure, Further Mechanics, Further Statistics, Decision. £30 per hour."
+description: "A-Level Further Maths tuition online, 1-to-1. Core Pure, Further Mechanics, Further Statistics, Decision. £40 per hour."
 blurb: "Core Pure plus your optional modules. 92% in this subject at A-Level."
 ---
 

@@ -3,10 +3,10 @@ title: GCSE Maths
 slug: gcse-maths
 level: GCSE
 order: 1
-price: "£20"
+price: "£25"
 boards: "AQA · Edexcel · OCR"
 subtitle: "Build the fluency and confidence to walk into the exam knowing you can handle whatever comes up."
-description: "GCSE Maths tuition online, 1-to-1. Foundation and Higher, all major exam boards. £20 per hour with a free trial session."
+description: "GCSE Maths tuition online, 1-to-1. Foundation and Higher, all major exam boards. £25 per hour with a free trial session."
 blurb: "Foundation and Higher, all boards. From closing gaps to chasing a grade 9."
 ---
 

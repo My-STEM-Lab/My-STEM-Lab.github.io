@@ -51,7 +51,7 @@ description: "Online 1-to-1 tuition in Maths, Further Maths, Physics and Computi
     </div>
 
     <div class="level-head mt"><h3>GCSE</h3>
-      <p class="level-price"><b>£20</b><span>per hour</span></p></div>
+      <p class="level-price"><b>£25</b><span>per hour</span></p></div>
     <div class="grid grid-4" style="margin-bottom:2.5rem">
       {% assign gcse = site.subjects | where: "level", "GCSE" | sort: "order" %}
       {% for s in gcse %}
@@ -67,7 +67,7 @@ description: "Online 1-to-1 tuition in Maths, Further Maths, Physics and Computi
     </div>
 
     <div class="level-head"><h3>A-Level</h3>
-      <p class="level-price"><b>£30</b><span>per hour</span></p></div>
+      <p class="level-price"><b>£40</b><span>per hour</span></p></div>
     <div class="grid grid-3" style="margin-bottom:2.5rem">
       {% assign alevel = site.subjects | where: "level", "A-Level" | sort: "order" %}
       {% for s in alevel %}
@@ -83,7 +83,7 @@ description: "Online 1-to-1 tuition in Maths, Further Maths, Physics and Computi
     </div>
 
     <div class="level-head"><h3>University admissions tests</h3>
-      <p class="level-price"><b>£40</b><span>per hour</span></p></div>
+      <p class="level-price"><b>£60</b><span>per hour</span></p></div>
     <div class="grid grid-3">
       {% assign tests = site.subjects | where: "level", "Admissions test" | sort: "order" %}
       {% for s in tests %}

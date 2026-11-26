@@ -3,10 +3,10 @@ title: GCSE Physics
 slug: gcse-physics
 level: GCSE
 order: 2
-price: "£20"
+price: "£25"
 boards: "AQA · Edexcel · OCR"
 subtitle: "The maths in GCSE Physics is the easy part. The hard part is knowing which idea applies — that's what we work on."
-description: "GCSE Physics tuition online, 1-to-1. Separate science and combined science, all major boards. £20 per hour with a free trial."
+description: "GCSE Physics tuition online, 1-to-1. Separate science and combined science, all major boards. £25 per hour with a free trial."
 blurb: "Separate and combined science. Equations, required practicals, and the six-markers."
 ---
 
