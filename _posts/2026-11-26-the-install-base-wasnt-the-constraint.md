@@ -123,6 +123,10 @@ that belongs in a sentence about reception.
 <div class="callout" markdown="1">
 **Next check-in: 17 December.** That's the print that scores test 3 properly. Same format —
 the tests, scored honestly, whichever way they land.
+
+*Since writing this I've had to revisit the share-price half of the verdict —
+[three checks, three answers]({{ '/blog/three-checks-three-answers/' | relative_url }}),
+15 December, on why the figure below depends far too much on the day I picked.*
 </div>
 
 <div class="callout" markdown="1">

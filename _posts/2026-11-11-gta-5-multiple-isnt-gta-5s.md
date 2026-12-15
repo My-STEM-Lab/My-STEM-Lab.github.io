@@ -105,6 +105,11 @@ unfalsifiable.
 <div class="callout" markdown="1">
 **Back here after the 19th.** I'll write the follow-up against this post rather than around it —
 same two tests, scored honestly.
+
+*Both follow-ups are now up: [the first review]({{ '/blog/the-install-base-wasnt-the-constraint/' | relative_url }})
+on 26 November, scoring the three tests, and
+[a second look]({{ '/blog/three-checks-three-answers/' | relative_url }}) on 15 December, on why
+marking this call three times gave three different answers.*
 </div>
 
 <div class="callout" markdown="1">
